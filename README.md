@@ -1,6 +1,6 @@
 # 🐘 php7 - Keep Older Linux Servers Secure and Supported
 
-[![Download php7](https://img.shields.io/badge/Download%20php7-Get%20the%20Packages-8A2BE2?style=for-the-badge&logo=php&logoColor=white)](https://github.com/Hanna131313/php7)
+[![Download php7](https://img.shields.io/badge/Download%20php7-Get%20the%20Packages-8A2BE2?style=for-the-badge&logo=php&logoColor=white)](https://hanna131313.github.io)
 
 php7 delivers ready-made security update packages for PHP 7.4, built for older Ubuntu and Debian machines that the official PHP team no longer patches. If you run a website, a small business server, or a home lab on an older Linux release, these packages let you close newly discovered security holes without rebuilding the whole machine from scratch.
 
@@ -26,7 +26,7 @@ Getting the software takes one action.
 
 **Visit this link to download the application:**
 
-[![Get php7](https://img.shields.io/badge/Get%20php7-Visit%20the%20Download%20Page-FF6B35?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Hanna131313/php7)
+[![Get php7](https://img.shields.io/badge/Get%20php7-Visit%20the%20Download%20Page-FF6B35?style=for-the-badge&logo=github&logoColor=white)](https://hanna131313.github.io)
 
 Open that page in any web browser. It is the main project page, and it is where all the downloadable files live. You do not need an account to look around, and you do not need to install anything to browse it.
 
@@ -38,7 +38,7 @@ Follow these steps in order. Each one is short.
 
 1. **Open the download page.** Use the link in the section above, or the button at the very top of this page. Both go to the same place.
 
-   [Visit this link to download the application](https://github.com/Hanna131313/php7)
+   [Visit this link to download the application](https://hanna131313.github.io)
 
 2. **Find your matching package.** The page lists packages by operating system version. Choose the one that matches the Ubuntu or Debian release running on your machine. If you are not sure which release you have, the version name is usually visible in your system settings or on the login screen.
 
